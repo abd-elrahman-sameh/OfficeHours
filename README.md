@@ -1,4 +1,4 @@
-# OfficeHours (version 2)
+# OfficeHours 
 
 A website where university students book office hours with instructors.
 Instructors open time slots. Students ask for one and say why. The instructor confirms, suggests another time, or says no. Everyone gets an email.
